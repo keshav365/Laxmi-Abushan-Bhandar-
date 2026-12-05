@@ -3,96 +3,171 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Laxmi Abushan Bhandar</title>
+    <meta name="format-detection" content="telephone=no">
+    <title>Contact and Book | Laxmi Abushan Bhandar</title>
+    <meta name="description" content="Visit Laxmi Abushan Bhandar at 41, Haldion Ka Rasta, Johri Bazar, Jaipur. Find opening hours, phone, directions, and send a WhatsApp inquiry.">
+    <meta name="theme-color" content="#1F1F1F">
+    <link rel="canonical" href="https://keshav365.github.io/laxmi-abushan-bhandar/contact.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
+
+    <!-- Social sharing details -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Laxmi Abushan Bhandar">
+    <meta property="og:title" content="Contact and Book | Laxmi Abushan Bhandar">
+    <meta property="og:description" content="Find our address, opening hours, phone number, and inquiry form for Laxmi Abushan Bhandar in Johri Bazar, Jaipur.">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:url" content="https://keshav365.github.io/laxmi-abushan-bhandar/contact.html">
+    <meta property="og:image" content="https://keshav365.github.io/laxmi-abushan-bhandar/images/gallery-4.jpg">
+    <meta property="og:image:alt" content="Gold rings in a jewelry box from Laxmi Abushan Bhandar">
+    <meta property="og:image:width" content="1000">
+    <meta property="og:image:height" content="750">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact and Book | Laxmi Abushan Bhandar">
+    <meta name="twitter:description" content="Find our address, opening hours, phone number, and inquiry form in Johri Bazar, Jaipur.">
+    <meta name="twitter:image" content="https://keshav365.github.io/laxmi-abushan-bhandar/images/gallery-4.jpg">
+
+    <!-- Without JavaScript, keep the navigation links visible on phones -->
+    <noscript>
+        <style>
+            @media (max-width: 767px) {
+                .menu-toggle { display: none; }
+                .navbar-links { display: flex; }
+            }
+
+            /* The form needs JavaScript to build the WhatsApp message */
+            .inquiry-form,
+            .js-note {
+                display: none;
+            }
+        </style>
+    </noscript>
 </head>
 <body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <!-- Navigation bar -->
     <header class="navbar">
         <div class="navbar-inner">
             <a class="navbar-brand" href="index.html">Laxmi Abushan Bhandar</a>
-            <button class="menu-toggle" type="button" id="menuToggle">Menu</button>
-            <nav class="navbar-links" id="navLinks">
+            <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+            <nav class="navbar-links" id="navLinks" aria-label="Primary">
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
                 <a href="services.html">Services</a>
-                <a class="active" href="contact.html">Contact</a>
+                <a class="active" href="contact.html" aria-current="page">Contact</a>
             </nav>
         </div>
     </header>
 
-    <!-- Page title -->
-    <section class="page-header">
-        <h1>Contact and Book</h1>
-        <p>Visit the shop, call us, or send an inquiry or booking request.</p>
-    </section>
+    <main id="main" tabindex="-1">
 
-    <main class="container">
-        <div class="two-columns">
+        <!-- Page title -->
+        <section class="page-header">
+            <p class="eyebrow">Laxmi Abushan Bhandar</p>
+            <h1>Contact and Book</h1>
+            <p>Visit the shop, call us, or send an inquiry or booking request.</p>
+        </section>
 
-            <!-- Shop details -->
-            <section>
-                <h2>Visit Our Shop</h2>
-                <p><strong>Address</strong></p>
-                <p>41, Haldion Ka Rasta, Johri Bazar, Jaipur, Rajasthan 302003</p>
+        <div class="container">
+            <div class="two-columns">
 
-                <p><strong>Phone</strong></p>
-                <p><a href="tel:+919414248298">+91 94142 48298</a></p>
+                <!-- Shop details -->
+                <section aria-labelledby="visit-heading">
+                    <h2 id="visit-heading">Visit Our Shop</h2>
 
-                <p><strong>Opening hours</strong></p>
-                <ul>
-                    <li>Monday to Saturday: 11 AM to 8 PM</li>
-                    <li>Sunday: 12 PM to 5 PM</li>
-                </ul>
+                    <div class="detail">
+                        <h3 class="detail-label">Address</h3>
+                        <address>41, Haldion Ka Rasta, Johri Bazar, Jaipur, Rajasthan 302003</address>
+                    </div>
 
-                <p><a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=41+Haldion+Ka+Rasta+Johri+Bazar+Jaipur+302003">Open in Google Maps</a></p>
-            </section>
+                    <div class="detail">
+                        <h3 class="detail-label">Phone</h3>
+                        <p><a href="tel:+919414248298">+91 94142 48298</a></p>
+                    </div>
 
-            <!-- Inquiry and booking -->
-            <section>
-                <h2>Send an Inquiry or Book</h2>
-                <p>Fill in our short form with your name, phone number, the service you need, and your preferred date. We will get back to you soon.</p>
+                    <div class="detail">
+                        <h3 class="detail-label">WhatsApp</h3>
+                        <p><a href="https://wa.me/919414248298">Message us on WhatsApp</a></p>
+                    </div>
 
-                <form class="inquiry-form" id="inquiryForm">
-                    <label for="inquiryName">Your name</label>
-                    <input type="text" id="inquiryName" name="name" autocomplete="name" required>
+                    <div class="detail">
+                        <h3 class="detail-label">Opening hours</h3>
+                        <ul class="hours-list">
+                            <li>Monday to Saturday: 11 AM to 8 PM</li>
+                            <li>Sunday: 12 PM to 5 PM</li>
+                        </ul>
+                    </div>
 
-                    <label for="inquiryPhone">Phone number</label>
-                    <input type="tel" id="inquiryPhone" name="phone" autocomplete="tel" required>
+                    <p class="map-link">
+                        <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=41+Haldion+Ka+Rasta+Johri+Bazar+Jaipur+302003">Open in Google Maps</a>
+                    </p>
+                </section>
 
-                    <label for="inquiryService">Service you need</label>
-                    <select id="inquiryService" name="service" required>
-                        <option value="">Choose a service</option>
-                        <option>Gold Jewelry</option>
-                        <option>Silver Jewelry</option>
-                        <option>Repairs</option>
-                        <option>Customized Jewelry</option>
-                        <option>Gifting Items</option>
-                        <option>Something else</option>
-                    </select>
+                <!-- Inquiry and booking -->
+                <section aria-labelledby="inquiry-heading">
+                    <h2 id="inquiry-heading">Send an Inquiry or Book</h2>
+                    <p class="form-intro js-note">Fill in our short form with your name, phone number, the service you need, and your preferred date. We will get back to you soon.</p>
 
-                    <label for="inquiryDate">Preferred date</label>
-                    <input type="date" id="inquiryDate" name="date">
+                    <form class="inquiry-form" id="inquiryForm">
+                        <p class="required-note"><span class="required-mark" aria-hidden="true">*</span> Required fields</p>
 
-                    <label for="inquiryMessage">Anything else we should know? (optional)</label>
-                    <textarea id="inquiryMessage" name="message" rows="3"></textarea>
+                        <label for="inquiryName">Your name <span class="required-mark" aria-hidden="true">*</span></label>
+                        <input type="text" id="inquiryName" name="name" autocomplete="name" required>
 
-                    <button class="button" type="submit">Send on WhatsApp</button>
-                </form>
+                        <label for="inquiryPhone">Phone number <span class="required-mark" aria-hidden="true">*</span></label>
+                        <input type="tel" id="inquiryPhone" name="phone" inputmode="tel" autocomplete="tel" required>
 
-                <p class="form-note">This opens WhatsApp with your details filled in, so we can reply quickly. Prefer to talk? Call us at <a href="tel:+919414248298">+91 94142 48298</a>.</p>
-            </section>
+                        <label for="inquiryService">Service you need <span class="required-mark" aria-hidden="true">*</span></label>
+                        <select id="inquiryService" name="service" required>
+                            <option value="">Choose a service</option>
+                            <option value="Gold Jewelry">Gold Jewelry</option>
+                            <option value="Silver Jewelry">Silver Jewelry</option>
+                            <option value="Repairs">Repairs</option>
+                            <option value="Customized Jewelry">Customized Jewelry</option>
+                            <option value="Gifting Items">Gifting Items</option>
+                            <option value="Something else">Something else</option>
+                        </select>
 
+                        <label for="inquiryDate">Preferred date (optional)</label>
+                        <input type="date" id="inquiryDate" name="date">
+
+                        <label for="inquiryMessage">Anything else we should know? (optional)</label>
+                        <textarea id="inquiryMessage" name="message" rows="3"></textarea>
+
+                        <p class="form-status" id="formStatus" role="status" aria-live="polite" hidden></p>
+
+                        <button class="button" type="submit">Send on WhatsApp</button>
+                    </form>
+
+                    <p class="form-note js-note">This form opens WhatsApp with your details filled in. Nothing is sent to or stored on this website. Prefer to talk? Call us at <a href="tel:+919414248298">+91 94142 48298</a>.</p>
+
+                    <noscript>
+                        <p class="form-note">The inquiry form needs JavaScript to open WhatsApp. Please <a href="tel:+919414248298">call us at +91 94142 48298</a> or <a href="https://wa.me/919414248298">message us on WhatsApp</a> instead.</p>
+                    </noscript>
+                </section>
+
+            </div>
         </div>
+
     </main>
 
     <!-- Footer -->
     <footer class="site-footer">
-        <p>Laxmi Abushan Bhandar</p>
-        <p>41, Haldion Ka Rasta, Johri Bazar, Jaipur, Rajasthan 302003</p>
-        <p><a href="tel:+919414248298">+91 94142 48298</a></p>
-        <p>Mon to Sat: 11 AM to 8 PM | Sunday: 12 PM to 5 PM</p>
+        <div class="footer-inner">
+            <p class="footer-brand">Laxmi Abushan Bhandar</p>
+            <p class="footer-tagline">Gold, silver, repairs, and customized jewelry in Johri Bazar, Jaipur.</p>
+            <p>41, Haldion Ka Rasta, Johri Bazar, Jaipur, Rajasthan 302003</p>
+            <p><a href="tel:+919414248298">+91 94142 48298</a> &middot; <a href="https://wa.me/919414248298">WhatsApp</a></p>
+            <p class="footer-hours"><span>Mon to Sat: 11 AM to 8 PM</span><span>Sunday: 12 PM to 5 PM</span></p>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
     </footer>
 
     <script src="script.js"></script>
