@@ -1,0 +1,7 @@
+Add four photos of the shop's work to this folder and name them:
+gallery-1.jpg
+gallery-2.jpg
+gallery-3.jpg
+gallery-4.jpg
+
+Use photos the owner has given you permission to use.
