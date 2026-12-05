@@ -234,6 +234,8 @@ h2 {
 
 .gallery img {
     width: 100%;
+    height: auto;
+    display: block;
 }
 
 /* Contact page: one column on phones */
@@ -254,6 +256,50 @@ h2 {
 .two-columns ul {
     margin-left: 24px;
     margin-bottom: 12px;
+}
+
+/* Inquiry form on the contact page */
+.inquiry-form {
+    display: grid;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.inquiry-form label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.inquiry-form input,
+.inquiry-form select,
+.inquiry-form textarea {
+    font-family: inherit;
+    font-size: 16px;
+    padding: 10px 12px;
+    border: 1px solid #E6DCC8;
+    background-color: #FFFFFF;
+    color: #1F1F1F;
+}
+
+.inquiry-form input:focus,
+.inquiry-form select:focus,
+.inquiry-form textarea:focus {
+    outline: 2px solid #8A6508;
+    outline-offset: 1px;
+}
+
+.inquiry-form .button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    margin-top: 14px;
+    justify-self: start;
+}
+
+.form-note {
+    font-size: 14px;
+    color: #6B5E45;
+    margin-top: 12px;
 }
 
 /* Footer */

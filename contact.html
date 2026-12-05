@@ -53,8 +53,35 @@
             <section>
                 <h2>Send an Inquiry or Book</h2>
                 <p>Fill in our short form with your name, phone number, the service you need, and your preferred date. We will get back to you soon.</p>
-                <p><a class="button" href="[TO REPLACE: Google Form link]">Open the Inquiry and Booking Form</a></p>
-                <p>Prefer to talk? Call us at <a href="tel:+919414248298">+91 94142 48298</a>.</p>
+
+                <form class="inquiry-form" id="inquiryForm">
+                    <label for="inquiryName">Your name</label>
+                    <input type="text" id="inquiryName" name="name" autocomplete="name" required>
+
+                    <label for="inquiryPhone">Phone number</label>
+                    <input type="tel" id="inquiryPhone" name="phone" autocomplete="tel" required>
+
+                    <label for="inquiryService">Service you need</label>
+                    <select id="inquiryService" name="service" required>
+                        <option value="">Choose a service</option>
+                        <option>Gold Jewelry</option>
+                        <option>Silver Jewelry</option>
+                        <option>Repairs</option>
+                        <option>Customized Jewelry</option>
+                        <option>Gifting Items</option>
+                        <option>Something else</option>
+                    </select>
+
+                    <label for="inquiryDate">Preferred date</label>
+                    <input type="date" id="inquiryDate" name="date">
+
+                    <label for="inquiryMessage">Anything else we should know? (optional)</label>
+                    <textarea id="inquiryMessage" name="message" rows="3"></textarea>
+
+                    <button class="button" type="submit">Send on WhatsApp</button>
+                </form>
+
+                <p class="form-note">This opens WhatsApp with your details filled in, so we can reply quickly. Prefer to talk? Call us at <a href="tel:+919414248298">+91 94142 48298</a>.</p>
             </section>
 
         </div>
